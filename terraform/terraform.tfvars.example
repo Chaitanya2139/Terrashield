@@ -1,0 +1,9 @@
+# Copy this file to terraform.tfvars and fill in your values
+# DO NOT commit terraform.tfvars to GitHub (it contains secrets)
+
+aws_region      = "us-east-1"
+project_name    = "terrashield"
+environment     = "production"
+key_name        = "your-ec2-key-pair-name"
+admin_cidr      = "0.0.0.0/0"
+github_username = "your-github-username"

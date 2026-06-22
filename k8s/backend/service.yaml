@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: terrashield-backend
+  namespace: terrashield
+spec:
+  selector:
+    app: terrashield-backend
+  ports:
+    - protocol: TCP
+      port: 5001
+      targetPort: 5001
+  type: ClusterIP
